@@ -1,0 +1,33 @@
+{
+ "n": 6015,
+ "name": "City Fairs & Markets Curator",
+ "function": "Record of favorite vendors and stalls",
+ "palette": "#ffb86c",
+ "layout": "barn",
+ "port": 60150,
+ "defaults": [
+  74.0,
+  18.5,
+  2.0,
+  8.0
+ ],
+ "result": [
+  55.5,
+  6.94,
+  34.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (market stalls and prices)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 44 l8-22 h68 l8 22 q-10 10-21 0 q-11 10-21 0 q-10 10-21 0 q-11 10-21 0 Z M28 58 v38 M92 58 v38 M20 96 h80\" fill=\"none\" stroke=\"#ffb86c\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
